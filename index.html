@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetroLink OS | Own Your Commute</title>
+    <meta name="description" content="MetroLink OS guarantees your daily commute. Fixed routes. Guaranteed seats. No more booking stress.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <i data-lucide="layers" class="logo-icon"></i>
+                <span>MetroLink <strong>OS</strong></span>
+            </div>
+            <div class="nav-links">
+                <a href="#story">The Problem</a>
+                <a href="#how">How it Works</a>
+                <a href="#route">Find Route</a>
+                <a href="#company">For Companies</a>
+                <a href="#route" class="btn btn-primary">Book Ride</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="badge">
+                    <span class="badge-dot"></span> Guaranteed Rides Daily
+                </div>
+                <h1>Never worry about your<br><span>office commute</span> again.</h1>
+                <p>Guaranteed rides. Fixed routes. Zero daily booking stress. Get a predictable commute on a pre-optimized route every single day.</p>
+                <div class="hero-actions">
+                    <a href="#route" class="btn btn-primary btn-large">Find My Route <i data-lucide="arrow-right"></i></a>
+                    <a href="#company" class="btn btn-secondary btn-large">Join via Company</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="hero.jpg" alt="MetroLink Commute" class="hero-main-image" onerror="this.src='https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80&w=1000&h=800';">
+                <div class="image-overlay"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Tagline Story Section -->
+    <section id="story" class="story-section">
+        <div class="container story-container">
+            <div class="story-content">
+                <h2 class="story-headline">Running late… again?<br>And it’s <span>not even your fault</span>. 🚦</h2>
+                
+                <div class="story-grid">
+                    <div class="story-card negative">
+                        <i data-lucide="x-circle"></i>
+                        <p>Traffic didn’t move.</p>
+                        <p>Your ride cancelled.</p>
+                        <p>And now your 9 AM meeting starts without you.</p>
+                        <div class="story-conclusion">That’s not bad luck.<br><strong>That’s broken commuting.</strong></div>
+                    </div>
+
+                    <div class="story-card positive">
+                        <div class="badge badge-success mb-4">Here’s a better way</div>
+                        <p class="aha-text">You step out → your ride is already there. No delays. No guessing. No stress.</p>
+                        <ul class="story-benefits">
+                            <li><i data-lucide="check-circle-2"></i> ✨ On-time pickups, every single day</li>
+                            <li><i data-lucide="check-circle-2"></i> 📍 Seamless metro & office connectivity</li>
+                            <li><i data-lucide="check-circle-2"></i> 💰 Fixed, predictable pricing—always</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="story-final">
+                    <h3>Because getting to work shouldn’t feel like a gamble.</h3>
+                    <p class="highlight-text">It should feel certain.</p>
+                    <a href="#route" class="btn btn-primary btn-large mt-4">Book your ride today. Show up on time, every time.</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works (Visual Map) -->
+    <section id="how" class="how-section">
+        <div class="container">
+            <div class="section-headers">
+                <h2>The OS for Urban Mobility</h2>
+                <p>Think of it as "Uber + Office Bus + AI routing" combined. We organize the system, you get the ride.</p>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="map-visualization">
+                    <div class="map-line"></div>
+                    <div class="map-node node-home">
+                        <i data-lucide="home"></i>
+                        <span>Home</span>
+                    </div>
+                    <div class="moving-vehicle">
+                        <i data-lucide="bus-front"></i>
+                    </div>
+                    <div class="map-node node-office">
+                        <i data-lucide="building"></i>
+                        <span>Office</span>
+                    </div>
+                    <div class="glass-card map-floating-card">
+                        <div class="status-indicator"></div>
+                        <p>Driver arrives in <strong>7 min</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Route Discovery (Aha Moment) -->
+    <section id="route" class="route-discovery">
+        <div class="container route-container">
+            <div class="section-headers">
+                <h2>Discover Your Predictable Commute</h2>
+                <p>Enter your locations and instantly find a fixed route that matches your office timings.</p>
+            </div>
+            
+            <div class="discovery-grid">
+                <div class="search-panel glass-card">
+                    <form id="route-form">
+                        <div class="input-group">
+                            <i data-lucide="map-pin"></i>
+                            <input type="text" id="home-input" placeholder="Home (e.g., Sector 57, Gurgaon)" required>
+                        </div>
+                        <div class="input-group">
+                            <i data-lucide="briefcase"></i>
+                            <input type="text" id="office-input" placeholder="Office (e.g., Cyber Hub)" required>
+                        </div>
+                        <div class="input-group">
+                            <i data-lucide="clock"></i>
+                            <select id="time-input" required>
+                                <option value="">Select Office Timing</option>
+                                <option value="9am">9:00 AM</option>
+                                <option value="930am">9:30 AM</option>
+                                <option value="10am">10:00 AM</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-full search-btn">Find My Route</button>
+                    </form>
+                </div>
+                
+                <div class="results-panel" id="route-results">
+                    <!-- Hidden until search -->
+                    <div class="empty-state">
+                        <i data-lucide="search" class="pulse-icon"></i>
+                        <p>Your routes will appear here.</p>
+                    </div>
+
+                    <!-- Populated dynamically via JS -->
+                    <div class="route-list" style="display: none;">
+                        <div class="route-card">
+                            <div class="route-header">
+                                <h3>Route A – Express Corridor</h3>
+                                <span class="badge badge-success">High Match</span>
+                            </div>
+                            <div class="route-details">
+                                <div class="detail-item">
+                                    <i data-lucide="clock"></i>
+                                    <div>
+                                        <p class="minor">Pickup</p>
+                                        <p class="strong">8:10 AM</p>
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <i data-lucide="map"></i>
+                                    <div>
+                                        <p class="minor">Drop</p>
+                                        <p class="strong">9:00 AM</p>
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <i data-lucide="credit-card"></i>
+                                    <div>
+                                        <p class="minor">Monthly</p>
+                                        <p class="strong">₹3,200</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="btn btn-outline w-full mt-4">Select Route</button>
+                        </div>
+
+                        <div class="route-card premium">
+                            <div class="route-header">
+                                <h3>Route B – Premium Non-Stop</h3>
+                                <span class="badge badge-premium">Fastest</span>
+                            </div>
+                            <div class="route-details">
+                                <div class="detail-item">
+                                    <i data-lucide="clock"></i>
+                                    <div>
+                                        <p class="minor">Pickup</p>
+                                        <p class="strong">8:25 AM</p>
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <i data-lucide="map"></i>
+                                    <div>
+                                        <p class="minor">Drop</p>
+                                        <p class="strong">9:00 AM</p>
+                                    </div>
+                                </div>
+                                <div class="detail-item">
+                                    <i data-lucide="credit-card"></i>
+                                    <div>
+                                        <p class="minor">Monthly</p>
+                                        <p class="strong">₹3,800</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary w-full mt-4">Select Route</button>
+                        </div>
+                        <p class="aha-moment"><i data-lucide="zap" class="accent-color"></i> Aha! It's like subscribing to a commute.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Dashboard & Features -->
+    <section class="features-split">
+        <div class="container container-split">
+            <!-- Left: Phone App Mockup -->
+            <div class="phone-mockup">
+                <div class="phone-screen glass-card">
+                    <div class="phone-header">
+                        <p>Tuesday, 8:05 AM</p>
+                        <h3>Good Morning, Alex</h3>
+                    </div>
+                    
+                    <div class="live-ride-card">
+                        <div class="live-status">
+                            <div class="pulsing-indicator"></div>
+                            <span>Your ride arrives in 7 minutes</span>
+                        </div>
+                        
+                        <div class="timeline">
+                            <div class="timeline-step">
+                                <div class="dot completed"></div>
+                                <p>Departs Hub (8:00 AM)</p>
+                            </div>
+                            <div class="timeline-step">
+                                <div class="dot completed"></div>
+                                <p>Stop 1: DLF Phase 1</p>
+                            </div>
+                            <div class="timeline-step active-step">
+                                <div class="dot active"></div>
+                                <div>
+                                    <p>Your Pickup: Sector 57</p>
+                                    <span class="subtext color-warning">Driver is 2 stops away</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="co-passengers">
+                            <p class="subtext">Fixed Commute Group</p>
+                            <div class="avatars">
+                                <div class="avatar">S</div>
+                                <div class="avatar">R</div>
+                                <div class="avatar">A</div>
+                                <span>+4</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="phone-insights">
+                        <div class="insight-mini">
+                            <i data-lucide="clock"></i>
+                            <div>
+                                <p class="value">4.2h</p>
+                                <p class="label">Saved</p>
+                            </div>
+                        </div>
+                        <div class="insight-mini">
+                            <i data-lucide="leaf"></i>
+                            <div>
+                                <p class="value">12kg</p>
+                                <p class="label">CO2</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Core Features -->
+            <div class="features-content">
+                <h2>Not just a ride.<br><span>A daily guarantee.</span></h2>
+                <p>We built MetroLink so you don't even have to open our app most days. Your seat is always waiting for you.</p>
+
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <div class="icon-box"><i data-lucide="refresh-cw"></i></div>
+                        <div>
+                            <h4>Auto-Rescheduling</h4>
+                            <p>Missed your ride? We automatically assign you to the next available route within minutes.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="icon-box"><i data-lucide="users"></i></div>
+                        <div>
+                            <h4>Fixed Commute Groups</h4>
+                            <p>Travel with the same people daily. It builds a natural trust layer and a safer network.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="icon-box"><i data-lucide="shield-check"></i></div>
+                        <div>
+                            <h4>Priority Guarantee</h4>
+                            <p>Once reserved, we adhere to a strict "No cancellation ever" policy. You always have a ride.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Corporate Magic Layer -->
+    <section id="company" class="corporate-section">
+        <div class="container text-center">
+            <h2 class="light-text">The Corporate Magic Layer ✨</h2>
+            <p class="light-text subtitle">Join hundreds of employees saving via their companies.</p>
+
+            <div class="corporate-cards">
+                <div class="corp-card">
+                    <div class="corp-icon"><i data-lucide="building-2"></i></div>
+                    <h3>Pre-Tax Savings</h3>
+                    <p>Pay automatically from your salary via HR integration.</p>
+                </div>
+                <div class="corp-card highlight">
+                    <div class="corp-icon"><i data-lucide="percent"></i></div>
+                    <h3>Company Subsidies</h3>
+                    <p>Your company covers 60% of the cost. You only pay ₹1,500/mo.</p>
+                    <div class="badge mt-3" style="color:var(--brand); border:none;">Most Popular</div>
+                </div>
+                <div class="corp-card">
+                    <div class="corp-icon"><i data-lucide="star"></i></div>
+                    <h3>Priority Routes</h3>
+                    <p>Direct routes assigned from high-density employee zones.</p>
+                </div>
+            </div>
+            
+            <button class="btn btn-primary btn-large mt-5">Check if your company offers MetroLink</button>
+        </div>
+    </section>
+
+    <!-- Footer / Final CTA -->
+    <footer class="footer">
+        <div class="container footer-content text-center">
+            <h2>Ready to own your commute?</h2>
+            <p>Join the waitlist or find your route today.</p>
+            <div class="mt-4">
+                <a href="#route" class="btn btn-primary btn-large">Find My Route</a>
+            </div>
+            
+            <div class="footer-links mt-5">
+                <span>© 2026 MetroLink OS. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
